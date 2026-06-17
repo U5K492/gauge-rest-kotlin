@@ -22,3 +22,6 @@ target
 
 # Kotlin / Maven
 *.class
+
+# gauge init でテンプレ展開時に残るダウンロード zip
+*.zip
